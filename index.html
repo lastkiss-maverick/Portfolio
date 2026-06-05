@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N. Aman Cooray | Cyber Security Engineer</title>
+  <meta name="description" content="Portfolio of N. Aman Cooray — Cyber Security Engineering student specialising in Microsoft Sentinel SOC, cloud security, and enterprise full-stack development." />
+  <meta property="og:title" content="N. Aman Cooray | Cyber Security Engineer" />
+  <meta property="og:description" content="Building secure digital systems with expertise in Microsoft Sentinel SOC operations, cloud security, and enterprise full-stack development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Feather Icons CDN -->
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
+  <header id="header">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <span class="logo-code-wrap">&lt;ac/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <a href="mailto:nimiraaman99@gmail.com" class="nav-cta" id="nav-cta-btn">
+        <i data-feather="mail"></i>
+        <span>Hire Me</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════ MAIN PORTFOLIO VIEW ═══════════════════════ -->
+  <main id="portfolio-main">
+
+    <!-- ─── HERO ─── -->
+    <section class="hero-section" id="home">
+      <div class="hero-bg">
+        <img src="hero_bg.png" alt="tech background" class="hero-bg-img" />
+        <div class="hero-bg-overlay"></div>
+        <!-- Animated particles canvas -->
+        <canvas id="particles-canvas"></canvas>
+      </div>
+
+      <div class="hero-content">
+        <!-- Status badge -->
+        <div class="hero-badge" id="hero-badge">
+          <span class="badge-dot"></span>
+          <span class="badge-text">Available for opportunities</span>
+        </div>
+
+        <!-- Portrait -->
+        <div class="hero-portrait-wrapper" id="hero-portrait">
+          <div class="portrait-ring portrait-ring-outer"></div>
+          <div class="portrait-ring portrait-ring-inner"></div>
+          <div class="portrait-circle">
+            <img src="image_0.png" alt="N. Aman Cooray" class="portrait-img" id="portrait-img" />
+          </div>
+          <div class="portrait-glow"></div>
+        </div>
+
+        <div class="hero-text" id="hero-text">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">N. Aman <span class="accent">Cooray</span></h1>
+          <div class="hero-role-container">
+            <span class="hero-role-prefix">Specialized in</span>
+            <span class="hero-role-typewriter" id="typewriter-text"></span>
+            <span class="hero-cursor">|</span>
+          </div>
+          <p class="hero-tagline">
+            Defending digital frontiers through cloud-native SOC operations,<br class="br-lg" />
+            proactive threat hunting, and security-first engineering.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-view-work-btn">
+              <span>View My Work</span>
+              <i data-feather="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-ghost" id="hero-contact-btn">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating stat cards -->
+        <div class="hero-stats" id="hero-stats">
+          <div class="stat-card" id="stat-soc">
+            <i data-feather="shield"></i>
+            <div>
+              <span class="stat-num">SOC</span>
+              <span class="stat-label">Certified</span>
+            </div>
+          </div>
+          <div class="stat-card" id="stat-users">
+            <i data-feather="users"></i>
+            <div>
+              <span class="stat-num">150+</span>
+              <span class="stat-label">Users Served</span>
+            </div>
+          </div>
+          <div class="stat-card" id="stat-projects">
+            <i data-feather="code"></i>
+            <div>
+              <span class="stat-num">4</span>
+              <span class="stat-label">Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-scroll-hint" id="hero-scroll-hint">
+          <span>Scroll to explore</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PROJECTS ─── -->
+    <section class="projects-section" id="projects">
+      <div class="section-header">
+        <p class="section-label">// featured work</p>
+        <h2 class="section-title">Selected <span class="accent">Projects</span></h2>
+        <p class="section-subtitle">Real-world security operations and full-stack engineering.</p>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- Project Card 1: Azure Sentinel -->
+        <article class="project-card featured" id="card-sentinel" data-project="sentinel">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80" alt="Azure Sentinel SOC Lab" class="card-visual-img" />
+            <div class="card-visual-overlay"></div>
+            <div class="card-category-tag">Security Operations</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Azure Sentinel SOC Lab</h3>
+            <p class="card-blurb">Cloud-native SOC environment on Azure with real-time brute-force detection, attacker IP tracking, and GeoIP threat visualization.</p>
+            <div class="card-tech-chips">
+              <span>Azure Sentinel</span><span>KQL</span><span>Ubuntu Pro</span><span>AMA</span>
+            </div>
+            <button class="btn btn-card" aria-label="View Sentinel project details">
+              <span>Case Study</span>
+              <i data-feather="arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Project Card 2: ERP System -->
+        <article class="project-card" id="card-erp" data-project="erp">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" alt="Enterprise ERP System" class="card-visual-img" />
+            <div class="card-visual-overlay"></div>
+            <div class="card-category-tag">Full-Stack Engineering</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Enterprise ERP System</h3>
+            <p class="card-blurb">Scalable Angular + Node.js ERP platform with full RBAC, serving 150+ users across multiple departments in a production environment.</p>
+            <div class="card-tech-chips">
+              <span>Angular</span><span>Node.js</span><span>SQLite</span><span>RBAC</span>
+            </div>
+            <button class="btn btn-card" aria-label="View ERP project details">
+              <span>Case Study</span>
+              <i data-feather="arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Project Card 3: Gateway Defense -->
+        <article class="project-card" id="card-gateway" data-project="gateway">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80" alt="Gateway Defensive Analysis" class="card-visual-img" />
+            <div class="card-visual-overlay"></div>
+            <div class="card-category-tag">Network Security</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Gateway Defensive Analysis</h3>
+            <p class="card-blurb">Non-invasive security assessment of a residential gateway — mapping active services, evaluating integrated IPS, and demonstrating OPSEC via identity randomization.</p>
+            <div class="card-tech-chips">
+              <span>Nmap</span><span>Firewall Analysis</span><span>IPS</span><span>OPSEC</span>
+            </div>
+            <button class="btn btn-card" aria-label="View Gateway project details">
+              <span>Case Study</span>
+              <i data-feather="arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Project Card 4: Library System -->
+        <article class="project-card" id="card-library" data-project="library">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80" alt="Library Management System" class="card-visual-img" />
+            <div class="card-visual-overlay"></div>
+            <div class="card-category-tag">Java Development</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Library Management System</h3>
+            <p class="card-blurb">Full-stack Java CRUD application built on OOP and SOLID principles, featuring secure access controls, search, and full borrowing lifecycle management.</p>
+            <div class="card-tech-chips">
+              <span>Java</span><span>OOP</span><span>SOLID</span><span>CRUD</span>
+            </div>
+            <button class="btn btn-card" aria-label="View Library project details">
+              <span>Case Study</span>
+              <i data-feather="arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section class="about-section" id="about">
+      <div class="about-inner">
+        <div class="about-left">
+          <p class="section-label">// about me</p>
+          <h2 class="section-title">Security by Design,<br/><span class="accent">Not by Afterthought.</span></h2>
+          <p class="about-body">
+            I am a Cyber Security Engineering student dedicated to mastering the art of defense in a rapidly evolving threat landscape. My focus is on architectural security—understanding the intricacies of "how to break" in order to build systems that are inherently resilient.
+          </p>
+          <p class="about-body">
+            While my early work included building enterprise-scale applications like ERP systems, my passion and expertise have converged on Security Operations (SOC) and Cloud Infrastructure Protection. I bridge the gap between deep technical analysis and high-level defensive strategy.
+          </p>
+
+          <!-- Education / Certs -->
+          <div class="credentials-grid">
+            <div class="credential-item" id="cred-bsc">
+              <i data-feather="award"></i>
+              <div>
+                <strong>BSc Cyber Security Engineering</strong>
+                <span>Undergraduate Degree</span>
+              </div>
+            </div>
+            <div class="credential-item" id="cred-comptia">
+              <i data-feather="lock"></i>
+              <div>
+                <strong>CompTIA Security+</strong>
+                <span>Industry Certification</span>
+              </div>
+            </div>
+            <div class="credential-item" id="cred-isc2">
+              <i data-feather="shield"></i>
+              <div>
+                <strong>ISC² Certified in Cybersecurity</strong>
+                <span>Industry Certification</span>
+              </div>
+            </div>
+            <div class="credential-item" id="cred-google">
+              <i data-feather="check-circle"></i>
+              <div>
+                <strong>Google Cybersecurity Professional</strong>
+                <span>Professional Certificate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <!-- Skills Clusters -->
+          <div class="skills-cluster" id="skills-cluster">
+
+            <div class="skill-group" id="skill-security">
+              <div class="skill-group-header">
+                <i data-feather="shield-off"></i>
+                <span>Security Operations</span>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-tag">Microsoft Sentinel SIEM</span>
+                <span class="skill-tag">KQL Query Development</span>
+                <span class="skill-tag">Linux Syslog & AMA</span>
+                <span class="skill-tag">Incident Response</span>
+              </div>
+            </div>
+
+            <div class="skill-group" id="skill-cloud">
+              <div class="skill-group-header">
+                <i data-feather="cloud"></i>
+                <span>Cloud & Networking</span>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-tag">Azure Monitor Agent</span>
+                <span class="skill-tag">Cisco Firewall Mgmt</span>
+                <span class="skill-tag">GeoIP Threat Enrichment</span>
+                <span class="skill-tag">Network Security Controls</span>
+              </div>
+            </div>
+
+            <div class="skill-group" id="skill-dev">
+              <div class="skill-group-header">
+                <i data-feather="code"></i>
+                <span>Full-Stack Development</span>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-tag">Angular Framework</span>
+                <span class="skill-tag">Node.js Backend</span>
+                <span class="skill-tag">SQLite with RBAC</span>
+                <span class="skill-tag">Java / OOP</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section class="contact-section" id="contact">
+      <div class="contact-bg-accent"></div>
+      <div class="contact-inner">
+        <div class="contact-left">
+          <p class="section-label">// let's connect</p>
+          <h2 class="section-title">Have a project in mind?<br/><span class="accent">Let's talk.</span></h2>
+          <p class="contact-desc">I'm open to cybersecurity roles, freelance engagements, and collaborative projects. Drop me a message and I'll get back to you within 24 hours.</p>
+
+          <div class="contact-channels">
+            <a href="mailto:nimiraaman99@gmail.com" class="contact-channel" id="contact-email-link">
+              <div class="channel-icon"><i data-feather="mail"></i></div>
+              <div class="channel-text">
+                <span class="channel-label">Email</span>
+                <span class="channel-value">nimiraaman99@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/971568765069" target="_blank" rel="noopener" class="contact-channel" id="contact-wa-link">
+              <div class="channel-icon"><i data-feather="message-circle"></i></div>
+              <div class="channel-text">
+                <span class="channel-label">WhatsApp</span>
+                <span class="channel-value">+971 56 876 5069</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/nimira-aman-36b852377" target="_blank" rel="noopener" class="contact-channel" id="contact-li-link">
+              <div class="channel-icon"><i data-feather="linkedin"></i></div>
+              <div class="channel-text">
+                <span class="channel-label">LinkedIn</span>
+                <span class="channel-value">Connect with me</span>
+              </div>
+            </a>
+            <div class="contact-channel non-link" id="contact-location-display">
+              <div class="channel-icon"><i data-feather="map-pin"></i></div>
+              <div class="channel-text">
+                <span class="channel-label">Location</span>
+                <span class="channel-value">Sharjah, UAE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group" id="form-name-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your full name" autocomplete="name" required />
+            </div>
+            <div class="form-group" id="form-email-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="your@email.com" autocomplete="email" required />
+            </div>
+            <div class="form-group" id="form-subject-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="What's this about?" required />
+            </div>
+            <div class="form-group" id="form-message-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+              <span id="btn-label">Send Message</span>
+              <i data-feather="send"></i>
+            </button>
+            <p class="form-success" id="form-success-msg">✓ Message sent successfully! I'll be in touch soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ PROJECT DETAIL OVERLAY ═══════════════════════ -->
+  <div class="project-overlay" id="project-overlay" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="overlay-header">
+      <button class="overlay-back-btn" id="overlay-back-btn" aria-label="Back to portfolio">
+        <i data-feather="arrow-left"></i>
+        <span>Back to Portfolio</span>
+      </button>
+      <div class="overlay-progress">
+        <span id="overlay-project-num">01</span>
+        <span class="overlay-slash">/</span>
+        <span>04</span>
+      </div>
+    </div>
+
+    <div class="overlay-content" id="overlay-content">
+      <!-- Dynamically filled by JS -->
+    </div>
+  </div>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer" id="main-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo footer-logo">
+          <span class="logo-code-wrap">&lt;ac/&gt;</span>
+        </a>
+        <p class="footer-tagline">Defending digital frontiers.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home" id="footer-home">Home</a>
+        <a href="#projects" id="footer-projects">Projects</a>
+        <a href="#about" id="footer-about">About</a>
+        <a href="#contact" id="footer-contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://github.com/lastkiss-maverick" target="_blank" rel="noopener" id="footer-github" aria-label="GitHub">
+          <i data-feather="github"></i>
+        </a>
+        <a href="https://linkedin.com/in/nimira-aman-36b852377" target="_blank" rel="noopener" id="footer-linkedin" aria-label="LinkedIn">
+          <i data-feather="linkedin"></i>
+        </a>
+        <a href="mailto:nimiraaman99@gmail.com" id="footer-email" aria-label="Email">
+          <i data-feather="mail"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 N. Aman Cooray. Designed and built with precision.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
